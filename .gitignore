@@ -1,0 +1,7 @@
+data/*.csv
+data/*.xlsx
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

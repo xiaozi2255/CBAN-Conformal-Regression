@@ -1,0 +1,24 @@
+{
+  "dataset": "airfoil",
+  "n_total": 1503,
+  "target_col": "Scaled_Sound_Pressure_Level",
+  "split": {"train": 0.6, "cal": 0.2, "test": 0.2},
+  "reference_split_from_train": 0.1,
+  "random_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "rba": {
+    "depth": 3,
+    "hidden_widths": [64, 64, 32],
+    "kl_weight": 0.01,
+    "kl_anneal_epochs": 20,
+    "mc_train": 8,
+    "mc_test": 100,
+    "optimizer": "adam",
+    "lr": 0.001,
+    "batch_size": 64,
+    "epochs": 200,
+    "early_stopping_patience": 20
+  },
+  "lambda_grid": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+  "coverage_constraint": {"nominal": 0.95, "tolerance": 0.01},
+  "alpha": 0.05
+}
